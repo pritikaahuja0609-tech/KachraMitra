@@ -1,0 +1,4 @@
+0 Dry Recyclable
+1 E-Waste & Hazardous 
+2 Non-recyclable and Background
+3 Wet Waste
